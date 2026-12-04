@@ -1,0 +1,22 @@
+{
+  "entries": [
+    {
+      "quantity": 1,
+      "card": {
+        "cardClass": "CreatureCard",
+        "id": "bebc14ff-cb46-431c-9d01-c8c76c80e8d6",
+        "name": "Searing Soloist",
+        "setName": "Alchemy: Reality Fracture",
+        "manaCost": "{2}{R}{R}",
+        "convertedManaCost": 4,
+        "colors": ["R"],
+        "rarity": "rare",
+        "price": 0.0,
+        "oracleText": "When this creature enters, conjure a card named Aria of Flame onto the battlefield.\nIf a red source you control would deal damage to a permanent or player, it deals that much damage plus 1 instead.",
+        "power": "3",
+        "toughness": "3",
+        "creatureTypes": "Orc Bard"
+      }
+    }
+  ]
+}
